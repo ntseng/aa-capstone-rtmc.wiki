@@ -1,5 +1,5 @@
 
-![Remember the Milk Clone](https://user-images.githubusercontent.com/6503151/154153777-09694edc-7e2f-4758-9e61-69778f615700.png)
+![Remember the Milk Clone](https://user-images.githubusercontent.com/6503151/154153937-087253aa-8473-4b32-91fc-2d155a287a55.png)
 
 ### Users
 A user represents someone signed up for the site who can make tasks and lists.
