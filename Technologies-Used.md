@@ -1,5 +1,6 @@
 Here are the technologies used to create this project:
 ## Frontend
+### Production
 - js-cookie
 - react
    - react-dom
@@ -9,7 +10,11 @@ Here are the technologies used to create this project:
 - redux
    - redux-thunk
 
+### Development
+- redux-logger
+
 ## Backend
+### Production
 - bcryptjs
 - cookie-parser
 - cors
@@ -25,3 +30,7 @@ Here are the technologies used to create this project:
 - pg
 - sequelize
    - sequelize-cli
+
+### Development
+- dotenv-cli
+- nodemon
