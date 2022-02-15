@@ -18,7 +18,7 @@ A task is something a user wants to remember to do (like get milk).
 |--------------------|-----------|--------------------------------------------|
 | id                 | integer   | Primary key                                |
 | ownerId            | integer   | Not null, Foreign key to Users (many side) |
-| listId             | integer   | Not null, Foreign key to Lists (many side) |
+| listId             | integer   | Foreign key to Lists (many side)           |
 | done               | boolean   | Not null                                   |
 | dueDate            | timestamp |                                            |
 | notes              | integer   |                                            |
