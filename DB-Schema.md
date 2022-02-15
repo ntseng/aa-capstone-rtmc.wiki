@@ -1,5 +1,5 @@
 
-![Remember the Milk Clone](https://user-images.githubusercontent.com/6503151/154146869-7baa0ed2-2ae9-4ddd-b0c5-3e71a5bf3f5b.png)
+![Remember the Milk Clone](https://user-images.githubusercontent.com/6503151/154153777-09694edc-7e2f-4758-9e61-69778f615700.png)
 
 ### Users
 A user represents someone signed up for the site who can make tasks and lists.
@@ -19,6 +19,7 @@ A task is something a user wants to remember to do (like get milk).
 | id                 | integer   | Primary key                                |
 | ownerId            | integer   | Not null, Foreign key to Users (many side) |
 | listId             | integer   | Soft link to Lists (many side)             |
+| title              | integer   | Not null                                   |
 | done               | boolean   | Not null                                   |
 | dueDate            | timestamp |                                            |
 | notes              | integer   |                                            |
