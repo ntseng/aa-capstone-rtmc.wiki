@@ -1,5 +1,5 @@
 
-![Remember the Milk Clone](https://user-images.githubusercontent.com/6503151/154175480-3aba6efb-2ba5-4424-8169-6b220fcf4a79.png)
+![Remember the Milk Clone](https://user-images.githubusercontent.com/6503151/155575529-b605ab08-0ed8-49d4-acc3-e34cf07b0d67.png)
 
 ### Users
 A user represents someone signed up for the site who can make tasks and lists.
@@ -8,6 +8,7 @@ A user represents someone signed up for the site who can make tasks and lists.
 |----------------|-----------|-------------|
 | id             | integer   | Primary key |
 | username       | string    | Not null    |
+| avatarURL      | string    |             |
 | hashedPassword | string    | Not null    |
 | inboxId        | integer   | Not null    |
 | createdAt      | timestamp |             |
